@@ -1,0 +1,34 @@
+let shdfgen = 7;
+undefined
+shdfgen
+7
+let irxqwdq = 9;
+undefined
+irxqwdq
+9
+let total = shdfgen + irxqwdq;
+undefined
+toatl
+VM5675:1 Uncaught ReferenceError: toatl is not defined
+    at <anonymous>:1:1
+(anonymous) @ VM5675:1Understand this error
+total
+16
+ const kdusv = 5;
+undefined
+kdusv
+5
+const gdqflqj = 3;
+undefined
+gdqflqj
+3
+let total = shdfgen * gdqflqj
+undefined
+total
+21
+const total = kdusv + irxqwdq 
+VM5963:1 Uncaught SyntaxError: Identifier 'total' has already been declaredUnderstand this error
+let amount = kdusv + irxqwdq;
+undefined
+amount
+14
